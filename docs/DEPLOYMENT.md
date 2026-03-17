@@ -29,7 +29,7 @@ npm run dev          # starts on http://localhost:5000
 # 4. In a new terminal — set up and start the frontend
 cd frontend
 npm install
-npm run dev          # starts on http://localhost:3000
+npm start            # starts on http://localhost:3000
 
 # 5. (Optional) Run the data ingestion pipeline
 cd data-ingestion

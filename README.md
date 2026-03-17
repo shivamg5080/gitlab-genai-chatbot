@@ -82,7 +82,7 @@ npm run dev
 ```bash
 cd ../frontend
 npm install
-npm run dev
+npm start
 # App available at http://localhost:3000
 ```
 
