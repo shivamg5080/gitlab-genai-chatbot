@@ -37,8 +37,10 @@ const useChat = () => {
     setError(null);
 
     try {
+      // Limit context to last 10 messages (including the current user message)
+      // to stay within reasonable API request sizes
       const history = buildConversationHistory(
-        messages.concat(userMessage).slice(-10) // Keep last 10 for context window
+        messages.concat(userMessage).slice(-10)
       );
 
       const data = await apiSendMessage(query.trim(), history);

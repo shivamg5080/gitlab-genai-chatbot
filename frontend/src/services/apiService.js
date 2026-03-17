@@ -58,9 +58,11 @@ export const sendMessage = async (query, conversationHistory = []) => {
  * @returns {Promise<Object>} API response data.
  */
 export const submitFeedback = async (messageId, rating, comment = '') => {
+  // Backend expects 'up' or 'down', not a numeric rating
+  const ratingValue = rating === 1 ? 'up' : 'down';
   const response = await apiClient.post('/chat/feedback', {
     message_id: messageId,
-    rating,
+    rating: ratingValue,
     comment,
   });
   return response.data;
