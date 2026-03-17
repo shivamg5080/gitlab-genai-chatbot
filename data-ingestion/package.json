@@ -1,0 +1,23 @@
+{
+  "name": "gitlab-genai-chatbot-data-ingestion",
+  "version": "1.0.0",
+  "description": "Data ingestion pipeline for GitLab GenAI Chatbot",
+  "main": "src/index.js",
+  "scripts": {
+    "ingest": "node src/index.js",
+    "scrape": "node src/scraper.js",
+    "process": "node src/textProcessor.js",
+    "embed": "node src/embeddingGenerator.js"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.21.0",
+    "axios": "^1.6.0",
+    "cheerio": "^1.0.0",
+    "dotenv": "^16.3.1",
+    "faiss-node": "^0.5.1",
+    "winston": "^3.11.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
